@@ -1,0 +1,20 @@
+{
+  "name": "omie-puente-whatsapp-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Puente local: escanear QR (WhatsApp Web) y enviar PDF desde Repositorio OMIE",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1",
+    "qrcode": "^1.5.4",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}
